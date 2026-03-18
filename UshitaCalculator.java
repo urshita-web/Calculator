@@ -7,6 +7,7 @@ public class UshitaCalculator extends JFrame implements ActionListener, KeyListe
     private JTextField display;
     private JLabel historyLabel;
     private JPanel panel;
+                // MADE BY URSHITA
 
     private String[] buttons = {
             "C", "√", "%", "DEL",
